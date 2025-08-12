@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dudas Frecuentes del Español | 西班牙文常見問題</title>
+    
+    <!-- Tailwind CSS para un diseño moderno y responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts para una tipografía limpia -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Estilos personalizados */
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-in-out;
+        }
+        .chinese-explanation {
+            background-color: #f8fafc; /* slate-50 */
+            border-left: 4px solid #3b82f6; /* blue-500 */
+            padding: 1rem;
+            margin-top: 1.5rem;
+            border-radius: 0.25rem;
+        }
+        .correct-answer {
+            border-color: #22c55e; /* green-500 */
+            background-color: #f0fdf4; /* green-50 */
+        }
+        .incorrect-answer {
+            border-color: #ef4444; /* red-500 */
+            background-color: #fef2f2; /* red-50 */
+        }
+        .feedback-icon {
+            display: inline-block;
+            margin-left: 8px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800">
+
+    <div class="container mx-auto max-w-4xl p-4 sm:p-8">
+        
+        <header class="text-center mb-10">
+            <h1 class="text-4xl sm:text-5xl font-bold text-slate-900">Dudas Frecuentes del Español</h1>
+            <h2 class="mt-2 text-lg text-slate-600">西班牙文常見問題 (Explicaciones y ejercicios interactivos)</h2>
+        </header>
+
+        <!-- Contenedor del Acordeón -->
+        <div id="accordion-container" class="space-y-4">
+
+            <!-- Duda 1: El Agua -->
+            <div class="accordion-item bg-white rounded-lg shadow-md overflow-hidden">
+                <button class="accordion-button w-full flex justify-between items-center text-left p-5 font-semibold text-xl text-slate-900 hover:bg-slate-50 transition-colors">
+                    <span>Duda 1: ¿Por qué «el agua» y no «la agua»?</span>
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <div class="p-5 border-t border-slate-200">
+                        <h3 class="text-lg font-semibold mb-2">La Explicación (La Regla Fonética)</h3>
+                        <p class="mb-4">La palabra "agua" es femenina, pero usamos el artículo masculino "el" en singular por una razón fonética: para evitar el mal sonido (cacofonía) que se produce al juntar dos vocales "a" seguidas ("la agua" suena como "lagua").</p>
+                        <ul class="list-disc list-inside space-y-2 mb-6">
+                            <li><b>Solo en singular:</b> En plural, la "s" separa los sonidos, por lo que volvemos a usar el femenino: <span class="font-semibold">las aguas</span>.</li>
+                            <li><b>El adjetivo es femenino:</b> La palabra sigue siendo femenina, así que el adjetivo debe concordar: <span class="font-semibold">el agua fría</span> (no "frío").</li>
+                            <li><b>Otros ejemplos:</b> el águila, el hacha, el alma, el hambre.</li>
+                        </ul>
+                        
+                        <div class="chinese-explanation">
+                            <h4 class="font-bold text-lg mb-2">中文解說 (繁體)</h4>
+                            <p>「agua」這個詞確實是陰性，但我們在單數時使用陽性冠詞「el」，是為了**發音優美**。如果說「la agua」，兩個「a」會連在一起，聽起來不清楚。這個規則只適用於**以重音「a」或「ha」開頭的單數陰性名詞**。</p>
+                            <ul class="list-disc list-inside mt-2">
+                                <li><b>複數恢復原狀：</b>複數時，名詞的「s」分開了母音，所以用回陰性冠詞：<span class="font-semibold">las aguas</span>。</li>
+                                <li><b>形容詞維持陰性：</b>名詞本質不變，所以形容詞必須是陰性：<span class="font-semibold">el agua fría</span>。</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="text-lg font-semibold mt-8 mb-4">Ejercicios Prácticos</h3>
+                        <div id="exercises-1" class="space-y-4">
+                            <div>1. <input type="text" id="q1-1" class="p-2 border rounded-md w-20"> águila vuela muy alto. <span class="feedback-icon" id="feedback-1-1"></span></div>
+                            <div>2. <input type="text" id="q1-2" class="p-2 border rounded-md w-20"> aula magna está llena. <span class="feedback-icon" id="feedback-1-2"></span></div>
+                            <div>3. <input type="text" id="q1-3" class="p-2 border rounded-md w-20"> hachas nuevas son para cortar leña. <span class="feedback-icon" id="feedback-1-3"></span></div>
+                            <div>4. Siento <input type="text" id="q1-4" class="p-2 border rounded-md w-20"> hambre terrible. <span class="feedback-icon" id="feedback-1-4"></span></div>
+                            <div>5. Todas <input type="text" id="q1-5" class="p-2 border rounded-md w-20"> armas deben registrarse. <span class="feedback-icon" id="feedback-1-5"></span></div>
+                            <div>6. <input type="text" id="q1-6" class="p-2 border rounded-md w-20"> agua de esta botella está fresca. <span class="feedback-icon" id="feedback-1-6"></span></div>
+                        </div>
+                        <div class="mt-6">
+                            <button onclick="checkAnswers(1)" class="px-4 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">Verificar Respuestas</button>
+                        </div>
+                        <div id="results-1" class="mt-4 font-semibold"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Duda 2: Millón de -->
+            <div class="accordion-item bg-white rounded-lg shadow-md overflow-hidden">
+                <button class="accordion-button w-full flex justify-between items-center text-left p-5 font-semibold text-xl text-slate-900 hover:bg-slate-50 transition-colors">
+                    <span>Duda 2: ¿Por qué «un millón de personas»?</span>
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <div class="p-5 border-t border-slate-200">
+                        <h3 class="text-lg font-semibold mb-2">La Explicación (Sustantivo vs. Adjetivo)</h3>
+                        <p class="mb-4">La palabra "millón" (y "millones") se considera un <strong>sustantivo</strong>, no un adjetivo. Por eso, necesita la preposición "de" para unirse a otro sustantivo, igual que decimos "un grupo <strong>de</strong> amigos".</p>
+                        <ul class="list-disc list-inside space-y-2 mb-6">
+                            <li><b>Mil es adjetivo:</b> No usa "de". Ejemplo: <span class="font-semibold">mil personas</span>.</li>
+                            <li><b>Millón es sustantivo:</b> Sí usa "de". Ejemplo: <span class="font-semibold">un millón de personas</span>.</li>
+                        </ul>
+
+                        <div class="chinese-explanation">
+                            <h4 class="font-bold text-lg mb-2">中文解說 (繁體)</h4>
+                            <p>關鍵在於詞性不同。「**millón**」(百萬) 在文法上是**名詞 (sustantivo)**，而「**mil**」(千) 是**形容詞 (adjetivo)**。</p>
+                            <ul class="list-disc list-inside mt-2">
+                                <li>因為「millón」是名詞，當它要和另一個名詞（如 personas）連接時，就需要介係詞「**de**」來幫忙，就像中文說「一群『的』朋友」。</li>
+                                <li>「mil」是形容詞，可以直接修飾名詞，所以不需要「de」。</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="text-lg font-semibold mt-8 mb-4">Ejercicios Prácticos</h3>
+                        <div id="exercises-2" class="space-y-4">
+                            <p>Completa con "de" si es necesario. Si no, deja el espacio en blanco.</p>
+                            <div>1. En mi ciudad viven dos millones <input type="text" id="q2-1" class="p-2 border rounded-md w-20"> personas. <span class="feedback-icon" id="feedback-2-1"></span></div>
+                            <div>2. La empresa vendió más de cinco mil <input type="text" id="q2-2" class="p-2 border rounded-md w-20"> unidades. <span class="feedback-icon" id="feedback-2-2"></span></div>
+                            <div>3. Se espera la llegada de un millón <input type="text" id="q2-3" class="p-2 border rounded-md w-20"> turistas. <span class="feedback-icon" id="feedback-2-3"></span></div>
+                            <div>4. Tengo mil <input type="text" id="q2-4" class="p-2 border rounded-md w-20"> cosas que hacer. <span class="feedback-icon" id="feedback-2-4"></span></div>
+                            <div>5. El presupuesto es de veinte millones <input type="text" id="q2-5" class="p-2 border rounded-md w-20"> dólares. <span class="feedback-icon" id="feedback-2-5"></span></div>
+                            <div>6. Cien mil <input type="text" id="q2-6" class="p-2 border rounded-md w-20"> gracias por tu ayuda. <span class="feedback-icon" id="feedback-2-6"></span></div>
+                        </div>
+                        <div class="mt-6">
+                            <button onclick="checkAnswers(2)" class="px-4 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">Verificar Respuestas</button>
+                        </div>
+                        <div id="results-2" class="mt-4 font-semibold"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Duda 3: Doscientos/as -->
+            <div class="accordion-item bg-white rounded-lg shadow-md overflow-hidden">
+                <button class="accordion-button w-full flex justify-between items-center text-left p-5 font-semibold text-xl text-slate-900 hover:bg-slate-50 transition-colors">
+                    <span>Duda 3: ¿«Doscientos» o «doscientas»?</span>
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <div class="p-5 border-t border-slate-200">
+                        <h3 class="text-lg font-semibold mb-2">La Explicación (Concordancia de Género)</h3>
+                        <p class="mb-4">Las centenas desde 200 hasta 900 funcionan como adjetivos y deben concordar en género (masculino/femenino) con el sustantivo al que acompañan.</p>
+                        <ul class="list-disc list-inside space-y-2 mb-6">
+                            <li><b>Masculino (-os):</b> Si el sustantivo es masculino. Ejemplo: <span class="font-semibold">doscientos coches</span>.</li>
+                            <li><b>Femenino (-as):</b> Si el sustantivo es femenino. Ejemplo: <span class="font-semibold">doscientas bicicletas</span>.</li>
+                            <li><b>¡Atención!</b> "Cien" y "mil" no cambian de género.</li>
+                        </ul>
+
+                        <div class="chinese-explanation">
+                            <h4 class="font-bold text-lg mb-2">中文解說 (繁體)</h4>
+                            <p>這是西班牙文最重要的規則之一：**性別一致性 (concordancia de género)**。從 200 到 900 的百位數，功能類似形容詞，字尾必須跟著名詞的性別變化。</p>
+                            <ul class="list-disc list-inside mt-2">
+                                <li>如果名詞是**陽性 (masculino)**，字尾用 **-os**。例如：doscient**os** coches。</li>
+                                <li>如果名詞是**陰性 (femenino)**，字尾用 **-as**。例如：doscient**as** bicicletas。</li>
+                                <li><b>注意：</b>此規則不適用於 cien (100) 和 mil (1000)。</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="text-lg font-semibold mt-8 mb-4">Ejercicios Prácticos</h3>
+                        <div id="exercises-3" class="space-y-4">
+                             <p>Escribe el número en letras.</p>
+                            <div>1. Tengo (200) <input type="text" id="q3-1" class="p-2 border rounded-md w-32"> amigas. <span class="feedback-icon" id="feedback-3-1"></span></div>
+                            <div>2. En el parking hay (300) <input type="text" id="q3-2" class="p-2 border rounded-md w-32"> coches. <span class="feedback-icon" id="feedback-3-2"></span></div>
+                            <div>3. La granja tiene (400) <input type="text" id="q3-3" class="p-2 border rounded-md w-32"> gallinas. <span class="feedback-icon" id="feedback-3-3"></span></div>
+                            <div>4. Se necesitan (500) <input type="text" id="q3-4" class="p-2 border rounded-md w-32"> firmas para la petición. <span class="feedback-icon" id="feedback-3-4"></span></div>
+                            <div>5. El libro tiene (600) <input type="text" id="q3-5" class="p-2 border rounded-md w-32"> páginas. <span class="feedback-icon" id="feedback-3-5"></span></div>
+                            <div>6. Asistieron (800) <input type="text" id="q3-6" class="p-2 border rounded-md w-32"> invitados a la boda. <span class="feedback-icon" id="feedback-3-6"></span></div>
+                        </div>
+                        <div class="mt-6">
+                            <button onclick="checkAnswers(3)" class="px-4 py-2 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">Verificar Respuestas</button>
+                        </div>
+                        <div id="results-3" class="mt-4 font-semibold"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // --- LÓGICA DEL ACORDEÓN ---
+        const accordionButtons = document.querySelectorAll('.accordion-button');
+        accordionButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const isOpening = !button.classList.contains('active');
+                
+                // Cierra todos los demás acordeones
+                accordionButtons.forEach(otherButton => {
+                    otherButton.classList.remove('active');
+                    otherButton.nextElementSibling.style.maxHeight = null;
+                    otherButton.querySelector('svg').style.transform = 'rotate(0deg)';
+                });
+
+                // Abre o cierra el actual si es necesario
+                if (isOpening) {
+                    const accordionContent = button.nextElementSibling;
+                    button.classList.add('active');
+                    accordionContent.style.maxHeight = accordionContent.scrollHeight + 'px';
+                    button.querySelector('svg').style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+
+        // --- LÓGICA DE LOS EJERCICIOS ---
+        const answers = {
+            1: { 'q1-1': 'el', 'q1-2': 'el', 'q1-3': 'las', 'q1-4': 'el', 'q1-5': 'las', 'q1-6': 'el' },
+            2: { 'q2-1': 'de', 'q2-2': '', 'q2-3': 'de', 'q2-4': '', 'q2-5': 'de', 'q2-6': '' },
+            3: { 'q3-1': 'doscientas', 'q3-2': 'trescientos', 'q3-3': 'cuatrocientas', 'q3-4': 'quinientas', 'q3-5': 'seiscientas', 'q3-6': 'ochocientos' }
+        };
+
+        function checkAnswers(exerciseNumber) {
+            const exerciseAnswers = answers[exerciseNumber];
+            let score = 0;
+            const totalQuestions = Object.keys(exerciseAnswers).length;
+
+            for (const questionId in exerciseAnswers) {
+                const input = document.getElementById(questionId);
+                const feedback = document.getElementById(`feedback-${questionId.slice(1)}`);
+                const userAnswer = input.value.trim().toLowerCase().replace(/\s+/g, ''); // Normaliza la respuesta
+                const correctAnswer = exerciseAnswers[questionId].replace(/\s+/g, '');
+
+                // Limpiar clases y feedback previo
+                input.classList.remove('correct-answer', 'incorrect-answer');
+                feedback.textContent = '';
+
+                if (userAnswer === correctAnswer) {
+                    input.classList.add('correct-answer');
+                    feedback.textContent = '✔️';
+                    feedback.style.color = '#22c55e';
+                    score++;
+                } else {
+                    input.classList.add('incorrect-answer');
+                    feedback.textContent = '❌';
+                    feedback.style.color = '#ef4444';
+                }
+            }
+
+            const resultsDiv = document.getElementById(`results-${exerciseNumber}`);
+            resultsDiv.textContent = `Tu puntuación: ${score} de ${totalQuestions}.`;
+            if (score === totalQuestions) {
+                resultsDiv.textContent += ' ¡Excelente trabajo!';
+                resultsDiv.style.color = '#166534'; // green-800
+            } else {
+                resultsDiv.style.color = '#991b1b'; // red-800
+            }
+        }
+    </script>
+
+</body>
+</html>
